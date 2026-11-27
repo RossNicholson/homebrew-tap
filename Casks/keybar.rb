@@ -1,6 +1,6 @@
 cask "keybar" do
-  version "1.5.2"
-  sha256 "68644b7f006b3419a7d26fc299d63f19639366d082de35c637e8db0f603da9f6"
+  version "1.5.3"
+  sha256 "94a4992abdfbfc13ca7926760b3fba12a993988ccf0e4bb14dce60566db87bf7"
 
   url "https://github.com/RossNicholson/keybar/releases/download/v#{version}/KeyBar-#{version}.dmg"
   name "KeyBar"
