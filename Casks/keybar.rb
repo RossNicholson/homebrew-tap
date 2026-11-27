@@ -4,7 +4,7 @@ cask "keybar" do
 
   url "https://github.com/RossNicholson/keybar/releases/download/v#{version}/KeyBar-#{version}.dmg"
   name "KeyBar"
-  desc "Menu bar app keeping API keys in the Keychain for Claude Code, via an MCP server"
+  desc "Menu bar app keeping API keys and passwords in the Keychain for Claude Code"
   homepage "https://github.com/RossNicholson/keybar"
 
   depends_on macos: :sonoma

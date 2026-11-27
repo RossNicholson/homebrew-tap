@@ -7,7 +7,7 @@ Mac apps by [Ross Nicholson](https://rossnicholson.dev), installable with [Homeb
 | **[BrewDock](https://github.com/RossNicholson/brewdock)** | Homebrew in your menu bar: browse, install, update and tidy up your apps and tools without the Terminal. | macOS 13 |
 | **[ClawdBar](https://github.com/RossNicholson/clawdbar)** | Your Claude Code 5-hour and 7-day usage limits, always in view in the menu bar. | macOS 13 |
 | **[Mop Up](https://github.com/RossNicholson/mop-up)** | Clean, uninstall and tune up your Mac: a friendly window on the open-source Mole cleaner. | macOS 14 |
-| **[KeyBar](https://github.com/RossNicholson/keybar)** | Your API keys in the Keychain, used by Claude Code through an MCP server without it ever seeing them. | macOS 14 |
+| **[KeyBar](https://github.com/RossNicholson/keybar)** | Your API keys and passwords in the Keychain, used by Claude Code through an MCP server without it ever seeing them. | macOS 14 |
 | **[Repo Radar](https://github.com/RossNicholson/reporadar)** | Every git repo on your Mac with work you haven't committed or pushed, in the menu bar. | macOS 14 |
 | **[MacPing](https://github.com/RossNicholson/macping)** | Ping lots of hosts at once in a grid of live tiles, with port checks, traceroute and a menu bar view. | macOS 14 |
 
