@@ -1,8 +1,8 @@
 class UtmMcp < Formula
   desc "MCP server that lets AI apps run and control UTM virtual machines"
   homepage "https://github.com/RossNicholson/utm-mcp"
-  url "https://github.com/RossNicholson/utm-mcp/releases/download/v1.0.1/utm-mcp-1.0.1.zip"
-  sha256 "4bfcd700f9ddce828794dc046c67e66c887c0ffc6950b3ee5e5f1aa4e0cc9b23"
+  url "https://github.com/RossNicholson/utm-mcp/releases/download/v1.1.0/utm-mcp-1.1.0.zip"
+  sha256 "599ca43d2b79a556520c97aeeb73a0e9c2b554fc16216b5c16a8fb1acd9b843e"
   license "MIT"
 
   depends_on macos: :sonoma
