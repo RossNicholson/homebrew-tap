@@ -1,6 +1,6 @@
 cask "macping" do
-  version "1.0.0"
-  sha256 "a51f18f85b48493ee602cc84a2820470ea3053b869094dead513deef06150de7"
+  version "1.0.1"
+  sha256 "72f634a697f0009bc240b1c60363fe36dd88c53673d0169c89b730a88973846f"
 
   url "https://github.com/RossNicholson/macping/releases/download/v#{version}/MacPing-#{version}.dmg"
   name "MacPing"
