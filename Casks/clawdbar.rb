@@ -1,6 +1,6 @@
 cask "clawdbar" do
-  version "1.3.7"
-  sha256 "4945877b079b16dc67879ee2e3f8e205ccc9c23d17af236229ebd90ddea485a5"
+  version "1.3.8"
+  sha256 "c8d6322c2ded3d240e56ebc4171b7d4b2646bbb8f5eea9cb0df0b9c130a6be21"
 
   url "https://github.com/RossNicholson/clawdbar/releases/download/v#{version}/ClawdBar-#{version}.dmg"
   name "ClawdBar"
