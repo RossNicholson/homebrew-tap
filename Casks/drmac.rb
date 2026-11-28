@@ -1,6 +1,6 @@
 cask "drmac" do
-  version "1.0.0"
-  sha256 "30aa6b154e5e9f37369a30e9dc4b9aecdddc71c336eb1bdb1d6544a720b13c69"
+  version "1.0.1"
+  sha256 "d1a7004069bba57022f23a7465af7f92988c3d32de677f4fb6f28e03e6dbb22b"
 
   url "https://github.com/RossNicholson/dr-mac/releases/download/v#{version}/DrMac-#{version}.dmg"
   name "Dr. Mac"
