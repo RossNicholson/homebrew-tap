@@ -1,6 +1,6 @@
 cask "taurine" do
-  version "1.0.0"
-  sha256 "e4c49abd8cd2491fc5d4767bcafd0a4f29370a4a6546af0b1bcc4fb68ae4a76e"
+  version "1.1.0"
+  sha256 "d7f65e9460db823485272917a4ecd02b65dcbc596aa6bbdb4656c6b835aafb7c"
 
   url "https://github.com/RossNicholson/taurine/releases/download/v#{version}/Taurine-#{version}.dmg"
   name "Taurine"
