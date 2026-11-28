@@ -1,6 +1,6 @@
 cask "brewdock" do
-  version "1.7.6"
-  sha256 "5770c780a1c474a38cb047711d0c199f4623c9da54edcbb7cbb8552bbec0f6a6"
+  version "1.7.7"
+  sha256 "598210a2b6f59c36f19c378e5e1eb8bf9ae72ed968a5285ca7427ce9fe9ca61e"
 
   url "https://github.com/RossNicholson/brewdock/releases/download/v#{version}/BrewDock-#{version}.dmg"
   name "BrewDock"
